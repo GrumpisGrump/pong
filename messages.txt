@@ -1,0 +1,3 @@
+Welcome! Press 'Start' to begin, and 'Select' to quit.   
+Left paddle won!
+Right paddle won!
